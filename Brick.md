@@ -1,5 +1,3 @@
-# Brick
-
 The core concept of the library: brick is everything. Everything is brick.
 
 All of the components of the system will be objects with bunch of functionality. For now I can see the following logic: 
