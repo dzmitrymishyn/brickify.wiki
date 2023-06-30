@@ -1,5 +1,3 @@
-# Renderer
-
 How will we render all the bricks? There should be a renderer that knows how to render each brick. I think a **hook** fits our case.
 
 ## Problems
