@@ -30,3 +30,19 @@ type Cache2 = Map<string, { element: ReactElement; Component: Brick; value: Bric
 I need `WeakMap` to make sure I don’t store a lot of values and unused values are removed from the memory. But I cannot use the same logic for the second cache. And the second cache stores a strong link to a value. It means that the `WeakMap` will not clean itself when I don’t use the value (e.g. the reference is updated. In this case we don’t have strong links in the codebase to the old value and `WeakMap` should remove the pair).
 
 I think I need to implement my own unreachable island algorithm.
+
+## 29.07.2023
+Current work: [link](https://github.com/jsbrick/brick/tree/d489076138b5241938c0b626d88412934abc2a31)
+
+So, I’ve updated the logic that I tried to describe in the previous notes. Right now I use single WeakMap for `BrickValues`. I can use the following map: `WeakMap<BrickValue, ReactElement<Omit<BrickValue, ‘brick’ | ‘id’>>>`. Also I can store any object value here.
+
+I thought that I cannot pass child values in components. It was smth like strong reference to a key and I thought that it disable garbage collection for these objects. But [the documentation of WeakMap](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap#why_weakmap) says:
+
+> allows garbage collection of any values if their key objects are not referenced from somewhere other than a WeakMap
+
+It means that I can use references to `BrickValue` like a value inside a WeakMap. So, it can simplify my life. Right now I pass to the components all the data I have in `BrickValue` and I can get rid of the second cache for `string` keys.
+It’s good to read the documentation sometimes ;)
+
+And yeah, I’ve added BrickValue. In any case we need to add some ID.
+
+**My next plan**: implement an inheritance logic for slots... And, of course, write tests.
