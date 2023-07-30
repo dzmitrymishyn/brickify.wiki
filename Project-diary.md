@@ -46,3 +46,12 @@ It’s good to read the documentation sometimes ;)
 And yeah, I’ve added BrickValue. In any case we need to add some ID.
 
 **My next plan**: implement an inheritance logic for slots... And, of course, write tests.
+
+## 30.07.2023
+Current work: [link](https://github.com/brickifyio/editor/tree/498b784eff8d4fd3785da7daba9cb3b5f792e504)
+
+It’s a really productive day. I implemented the logic with inheritance. You can see on the container component to understand it works or not. So, the logic is: 
+
+> I can set `slots` to a brick and use some custom bricks for the children. But I can define only `slotName`. In that case I should use the parents bricks.
+
+The implementation is in [the file](https://github.com/brickifyio/editor/blob/498b784eff8d4fd3785da7daba9cb3b5f792e504/src/shared/bricks/useBrickBuilder/useBrickBuilder.tsx)
