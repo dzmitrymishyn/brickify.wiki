@@ -55,3 +55,16 @@ It’s a really productive day. I implemented the logic with inheritance. You ca
 > I can set `slots` to a brick and use some custom bricks for the children. But I can define only `slotName`. In that case I should use the parents bricks.
 
 The implementation is in [the file](https://github.com/brickifyio/editor/blob/498b784eff8d4fd3785da7daba9cb3b5f792e504/src/shared/bricks/useBrickBuilder/useBrickBuilder.tsx)
+
+## 04.08.2023
+Current work: [link](https://github.com/brickifyio/editor/tree/0e94181cfdef4804450c6c71150fa3efd5ba77ad/src)
+
+The tests were written. Not good ones. I need to upgrade them when I add context with id generator, logger, etc. Also I need to check caching. I need to make sure that everything works how it supposed to work.
+
+Also the first pull request were merged: https://github.com/brickifyio/editor/pull/1. I’m happy that the first step taken!
+
+The next steps should be: 
+
+- check linter. I don’t really like how it works;
+- add workflows for linter and tests;
+- text formatting and paragraph/text component;
