@@ -69,7 +69,7 @@ The next steps should be:
 - add workflows for linter and tests;
 - text formatting and paragraph/text component;
 
-## 05.08.2023
+## 08.08.2023
 
 The next stage of the project is `Paragraph`/`Text` component and surround logic. I want to implement my own format events from [execCommand](https://developer.mozilla.org/en-US/docs/Web/API/Document/execCommand). For now it’s deprecated. Also there is a [spec from W3C](https://w3c.github.io/editing/docs/execCommand/) that we can use in the implementation.
 
