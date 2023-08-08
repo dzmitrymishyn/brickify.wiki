@@ -68,3 +68,17 @@ The next steps should be:
 - check linter. I don’t really like how it works;
 - add workflows for linter and tests;
 - text formatting and paragraph/text component;
+
+## 05.08.2023
+
+The next stage of the project is `Paragraph`/`Text` component and surround logic. I want to implement my own format events from [execCommand](https://developer.mozilla.org/en-US/docs/Web/API/Document/execCommand). For now it’s deprecated. Also there is a [spec from W3C](https://w3c.github.io/editing/docs/execCommand/) that we can use in the implementation.
+
+The goals is to create custom implementation for `execCommand` for react project (maybe not only for react). We need to wrap/unwrap html with new tags and it could be custom.
+
+The following logic works for some cases but it’s bad for e.g. formatting to bold list items
+
+```ts
+const fragment = range.extractContents();
+newElement.append(fragment);
+range.insertNode(newElement);
+```
