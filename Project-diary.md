@@ -82,3 +82,18 @@ const fragment = range.extractContents();
 newElement.append(fragment);
 range.insertNode(newElement);
 ```
+
+## 01.11.2023
+
+Well.... It's been a long time since my last entry. 
+There have been almost no changes. I have prepared three major functions: `reshape`, which calls either `surround` or `expose` depending on the current state of the container. Their implementations you can see [here](https://github.com/brickifyio/editor/tree/123e28431ae5aa0cd5080a236a233a7eaff8e350/src/shared/browser/manipulations).
+
+I tried to use several approaches for them and they’re not ideal solutions. 
+
+For the `surround` logic I use “bubble-up” approach: I get the deepest node and surround all the levels up to my container.
+
+For the `expose` logic, I do the opposite: I start with the container and expose all the nodes down to my `startContainer` and `endContainer`
+
+All the functions return new `Range` object and we can use it to restore the range if we need.
+
+Also I didn’t write tests for the these major functions. I need to add them in the future. I want to start working with next steps of the project.
