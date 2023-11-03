@@ -107,11 +107,13 @@ Current results you can see on the attached screenshot:
 <img width="498" alt="image" src="https://github.com/brickifyio/editor/assets/14957019/8ee48f4f-dafb-437a-b83a-30908ac121c8">
 
 As you can see each inline element is react element and we have full control. The `Paragraph` component receives html code like this: 
+
 ```html
 1Lorem <strong><strong>i<em>ps</em>um</strong></strong> dolar sit <strong>amet</strong>
 ```
 
 In the Elements tab you can see the following structure: 
+
 <img width="220" alt="image" src="https://github.com/brickifyio/editor/assets/14957019/223c704a-315d-42a6-8f1c-332748623ca7">
 
 Looks good, especially if we remember that everything on the screen is React :)
