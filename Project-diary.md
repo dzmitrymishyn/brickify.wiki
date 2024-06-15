@@ -117,3 +117,14 @@ In the Elements tab you can see the following structure:
 <img width="220" alt="image" src="https://github.com/brickifyio/editor/assets/14957019/223c704a-315d-42a6-8f1c-332748623ca7">
 
 Looks good, especially if we remember that everything on the screen is React :)
+
+## 15.06.2024
+
+Half of the year and no messages here... It was expected!
+I spent little time on the project and I have no forgiveness...
+
+So, I spent some time to create a monorepo from the project and split it to some packages. I hope it's a good idea. I killed linter since I don't really want to use airbnb codestyle without flat configuration in the monorepo.
+
+I prepared pretty fine logic for the multiple updates! I can even remove a lot of paragraphs at once without any additional logic like everyone usually produce!
+
+What's next? I want to work with selection and ranges. I need to restore the cursor on any update. I want to think about the best way of doing this but I think I have to calculate the cursor position starting probably from Editor... Maybe I'm wrong and I need to use only some specific bricks? I'm not sure about that
