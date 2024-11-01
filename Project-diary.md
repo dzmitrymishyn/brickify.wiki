@@ -128,3 +128,18 @@ So, I spent some time to create a monorepo from the project and split it to some
 I prepared pretty fine logic for the multiple updates! I can even remove a lot of paragraphs at once without any additional logic like everyone usually produce!
 
 What's next? I want to work with selection and ranges. I need to restore the cursor on any update. I want to think about the best way of doing this but I think I have to calculate the cursor position starting probably from Editor... Maybe I'm wrong and I need to use only some specific bricks? I'm not sure about that
+
+## 01.11.2024
+
+Half of the year... Again!
+I made a huge progress but there're several refactorings... So, today I'm going to make one more...
+
+What the current status?
+
+- The plugins system was introduced
+- I split the system on the following modules
+  - **Renderer**<br />It's a stupid module that can render a json, cache the results and allow to pass plugins
+  - **Editor**<br />Here's a logic for mutations, changes, commands
+  - **Components**<br />Addition to Editor. It allow you to inject into editor only needed for you components. It should potentially optimize bundle size.
+
+But again I want to make refactoring to split the system on these modules. It's a pet project so it's legal to do such kind of stuff 
